@@ -4,4 +4,4 @@ My pixel art design and game art experiments.
 
 Created with krita.
 
-![My First Pixel Art](katy2.png)
+![My First Pixel Art](./katty2.png)
